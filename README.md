@@ -1,7 +1,7 @@
 # 👨‍💻 Olá, meu nome é Marcos, mas prefiro que me chame de Santana!
 
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Marcos Santana - Desenvolvedor Full Stack em formação" />
+  <img src="./assets/banner.jpg" width="100%" alt="Marcos Santana - Desenvolvedor Full Stack em formação" />
 </p>
 
 <p align="center">
